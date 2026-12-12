@@ -6,7 +6,7 @@ orden: 0
 nivel: 1
 cabecera: /img/000.webp
 epigrafe: Entre sus muros caben los terrores antiguos y los que aún no tienen nombre.
-lema: Rol en vivo de Imago Larp en el universo de Witchards Society.
+lema: Rol en vivo de Imago Larp en el universo de Witchards Society
 bloques:
   - contenido: >-
       ## *Consecuencias* ya se jugó
