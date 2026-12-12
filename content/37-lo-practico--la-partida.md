@@ -9,9 +9,7 @@ cabecera: /img/163.webp
 
 ## ¿Qué es el evento?
 
-*Academia Piedralberche: Consecuencias* es un evento de rol en vivo ambientado en el lado más académico de la Sociedad Hechimante. El peligro ya no está a las puertas, pero ha dejado cicatrices que tardan en sanar. Tras los acontecimientos recientes, la Academia sigue formando hechimantes bajo la mirada de todos, y sus pasillos guardan deudas sociales y secretos mal cerrados. Piedralberche vuelve al centro con una pregunta incómoda: ¿quién decide qué es necesario y quién paga el precio?
-
-*Consecuencias* se jugó del 13 al 15 de noviembre de 2026.
+*Academia Piedralberche* es un evento de rol en vivo ambientado en el lado más académico de la Sociedad Hechimante. El peligro ya no está a las puertas, pero ha dejado cicatrices que tardan en sanar. Tras los acontecimientos recientes, la Academia sigue formando hechimantes bajo la mirada de todos, y sus pasillos guardan deudas sociales y secretos mal cerrados. Piedralberche vuelve al centro con una pregunta incómoda: ¿quién decide qué es necesario y quién paga el precio?
 
 #### Un mundo de magia
 
@@ -25,10 +23,6 @@ Esta partida deja atrás la etapa de iniciación. Gente con prestigio se ha qued
 
 En la Academia, cada ejercicio se convierte en un escaparate y cada grupo de trabajo en una negociación encubierta. La magia se usa con intención y siempre ante testigos. Puedes ser alumno, docente, emisario, protector, acusador o peón útil, y en cualquier caso tendrás que decidir cuánto estás dispuesto a deber.
 
-#### El eco del Palpitar
-
-El Palpitar dejó de latir, pero dejó marca. Se rompieron tradiciones y se torcieron juramentos, y hay quien aún no distingue si lo que siente es suyo o un resto pegado a la piel. Esas secuelas sirven de arma o de excusa, y a veces son la única verdad que queda.
-
 #### Vínculos
 
 Las relaciones son tensas y reales: padrinos y pupilos, rivales, confidentes, exparejas, juramentos viejos. Las alianzas sostienen y también ahogan. Lo que elijas hoy puede salvarte mañana o dejarte solo cuando todo se vuelva oficial.
@@ -39,7 +33,7 @@ La política entra por la puerta principal aunque nadie la invite: custodias, le
 
 #### Ecos antiguos
 
-Bajo todo eso persiste un rumor antiguo: hay nombres que no deberían pronunciarse y alguien los está recordando. Quien lo entiende sabe que, si esto avanza, lo aprendido no servirá de garantía.
+Bajo todo eso persiste un rumor antiguo: hay nombres que no deberían pronunciarse y alguien los está recordando. Los terrores de siempre siguen dormidos bajo la piedra, y otros más recientes han encontrado ya dónde esconderse. Quien lo entiende sabe que, si esto avanza, lo aprendido no servirá de garantía.
 
 #### Inmersión
 

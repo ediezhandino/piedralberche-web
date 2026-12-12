@@ -5,15 +5,16 @@ titulo: Academia Piedralberche
 orden: 0
 nivel: 1
 cabecera: /img/000.webp
+epigrafe: Entre sus muros caben los terrores antiguos y los que aún no tienen nombre.
 lema: Rol en vivo de Imago Larp en el universo de Witchards Society
 ---
 
 ::: aviso
 ## *Consecuencias* ya se jugó
 
-*Academia Piedralberche: Consecuencias* se celebró del 13 al 15 de noviembre de 2026 en Fuentelencina (Guadalajara). Gracias a quienes la jugaron y la hicieron posible.
+La última edición, *Academia Piedralberche: Consecuencias*, ya terminó. Gracias a quienes la jugaron y la hicieron posible.
 
-Las novedades sobre la próxima edición llegarán por nuestro canal de Discord y por esta web. Si tienes cualquier pregunta, escríbenos a [imagolarp@gmail.com](mailto:imagolarp@gmail.com).
+La próxima edición se anunciará en esta web. Si tienes cualquier pregunta, escríbenos a [imagolarp@gmail.com](mailto:imagolarp@gmail.com).
 :::
 
 ## Un evento de rol en vivo en el universo de

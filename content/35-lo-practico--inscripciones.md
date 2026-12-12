@@ -8,20 +8,19 @@ cabecera: /img/162.webp
 ---
 
 ::: aviso
-Las inscripciones de *Consecuencias* están cerradas. Anunciaremos las fechas y las plazas de la próxima edición en nuestro canal de Discord y en esta web.
+Las inscripciones están cerradas. Publicaremos las condiciones y las plazas de la próxima edición en esta web.
 :::
 
 ## Cómo funcionan las inscripciones
 
-Cada edición abre un periodo de inscripción con un formulario. Después revisamos las inscripciones por la seguridad de todo el grupo y procuramos una mezcla de niveles de experiencia en rol en vivo, orígenes geográficos y sociales y cultura rolera.
+Cada edición abre un periodo de inscripción con un formulario. Después revisamos las inscripciones por la seguridad de todo el grupo y procuramos una mezcla de niveles de experiencia en rol en vivo, orígenes geográficos y sociales y cultura rolera. Cuando tu inscripción queda confirmada, te enviamos la invitación a nuestro servidor de Discord.
 
 Las plazas incluyen pensión completa desde la cena del viernes hasta el desayuno del domingo. La comida del domingo es opcional y se paga aparte.
 
 Puedes pagar la plaza de una vez o en tres plazos. Si necesitas más plazos, escríbenos a [imagolarp@gmail.com](mailto:imagolarp@gmail.com).
 
-### Referencia: *Consecuencias* (2026)
+### Referencia de la última edición
 
-- Fechas: del viernes 13 al domingo 15 de noviembre de 2026.
 - Lugar: Fuentelencina (Guadalajara).
 - 60 plazas de jugador, a 215 €.
 - 22 plazas de PNJ y ayudantes, a 175 €.
