@@ -4,19 +4,10 @@
 Uso: python3 build.py  ->  crea la carpeta _site/
 
 Formato de cada página (content/NN-nombre.md):
-  Cabecera entre líneas '---' con ruta, menu, titulo, orden, nivel y, si la hay, cabecera (imagen).
-  Cuerpo en Markdown sencillo: ## títulos, párrafos, listas con '- ', imágenes ![texto alternativo](/img/NNN.webp)
-  y estos bloques propios:
-    ::: tarjetas          una línea por tarjeta:  ![alt](/img/x.webp) | [Texto](/ruta/)
-    :::
-    ::: galeria           una línea por imagen:   ![alt](/img/x.webp) | pie de foto
-    :::
-    ::: lado ![alt](/img/x.webp)     imagen al lado del texto que sigue, hasta ':::'
-    :::
-    ::: aviso             recuadro destacado, hasta ':::'
-    :::
-    ::: boton [Texto](enlace)
-    ::: video IDENTIFICADOR_DE_YOUTUBE
+  Cabecera YAML entre líneas '---' con ruta, menu, titulo, orden, nivel, cabecera (imagen), epigrafe y lema (portada)
+  y bloques: una lista donde cada elemento tiene 'tipo' (texto, aviso, boton, video, tarjetas, galeria o lado).
+  Los textos usan Markdown sencillo: ## títulos, párrafos, listas con '- ', imágenes ![texto alternativo](/img/NNN.webp).
+  Si una página no tiene 'bloques', se usa el cuerpo del archivo escrito con el formato antiguo de bloques ':::'.
 """
 import os, re, html, json, shutil, glob
 
@@ -25,17 +16,44 @@ DOMAIN = 'https://www.piedralberche.es'
 OUT = '_site'
 E = html.escape
 
+try:
+    import yaml
+except ImportError:
+    import subprocess, sys
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '--quiet', '--user', '--break-system-packages', 'pyyaml'], check=False)
+    import yaml
+
+def bloques_a_md(bloques):
+    """Convierte la lista de bloques del editor visual al formato interno de ::: bloques."""
+    out = []
+    for b in bloques or []:
+        t = b.get('tipo')
+        if t == 'texto':
+            out.append((b.get('contenido') or '').strip())
+        elif t == 'aviso':
+            out.append('::: aviso\n%s\n:::' % (b.get('contenido') or '').strip())
+        elif t == 'boton':
+            out.append('::: boton [%s](%s)' % (b.get('texto') or '', b.get('enlace') or ''))
+        elif t == 'video':
+            out.append('::: video %s' % (b.get('id') or '').strip())
+        elif t == 'tarjetas':
+            out.append('::: tarjetas\n%s\n:::' % '\n'.join('![](%s) | [%s](%s)' % (i.get('imagen') or '', i.get('titulo') or '', i.get('enlace') or '') for i in b.get('items') or []))
+        elif t == 'galeria':
+            out.append('::: galeria\n%s\n:::' % '\n'.join('![%s](%s) | %s' % (i.get('descripcion') or '', i.get('imagen') or '', i.get('pie') or '') for i in b.get('items') or []))
+        elif t == 'lado':
+            out.append('::: lado ![%s](%s)\n%s\n:::' % (b.get('descripcion') or '', b.get('imagen') or '', (b.get('contenido') or '').strip()))
+    return '\n\n'.join(x for x in out if x)
+
 def read_pages():
     pages = []
     for f in sorted(glob.glob('content/*.md')):
         raw = open(f, encoding='utf-8').read()
-        m = re.match(r'---\n(.*?)\n---\n(.*)', raw, re.S)
-        meta = dict(line.split(': ', 1) for line in m.group(1).splitlines() if ': ' in line)
-        # Pages CMS puede poner comillas a los valores al guardar
-        meta = {k: (v[1:-1] if len(v) > 1 and v[0] == v[-1] and v[0] in '"\'' else v) for k, v in meta.items()}
+        m = re.match(r'---\n(.*?)\n---\n?(.*)', raw, re.S)
+        meta = yaml.safe_load(m.group(1)) or {}
+        meta = {k: ('' if v is None else v) for k, v in meta.items()}
         meta['orden'] = int(meta.get('orden', 0))
         meta['nivel'] = int(meta.get('nivel', 1))
-        meta['body'] = m.group(2)
+        meta['body'] = bloques_a_md(meta['bloques']) if meta.get('bloques') else m.group(2)
         pages.append(meta)
     pages.sort(key=lambda p: p['orden'])
     return pages
@@ -43,6 +61,7 @@ def read_pages():
 SIZES = json.load(open('medidas.json')) if os.path.exists('medidas.json') else {}
 
 def inline(t):
+    t = re.sub(r'\\([\\`*_{}\[\]()#+.!|~<>-])', r'\1', t)
     t = E(t, quote=False)
     def link(m):
         txt, url = m.group(1), m.group(2)
@@ -126,15 +145,15 @@ def blocks(md):
             ident = re.sub(r'[^\w]+', '-', text.lower()).strip('-')[:60]
             out.append('<h%d id="%s">%s</h%d>' % (lvl, E(ident), inline(text), lvl))
             i += 1; continue
-        if re.match(r'(- |\d+\. )', s):
+        if re.match(r'([-*+] |\d+\. )', s):
             flush()
-            tag = 'ul' if s.startswith('- ') else 'ol'
+            tag = 'ul' if re.match(r'[-*+] ', s) else 'ol'
             items = []
-            while i < len(lines) and re.match(r'(- |\d+\. )', lines[i].strip()):
-                items.append('<li>%s</li>' % inline(re.sub(r'^(- |\d+\. )', '', lines[i].strip())))
+            while i < len(lines) and re.match(r'([-*+] |\d+\. )', lines[i].strip()):
+                items.append('<li>%s</li>' % inline(re.sub(r'^([-*+] |\d+\. )', '', lines[i].strip())))
                 i += 1
             out.append('<%s>%s</%s>' % (tag, ''.join(items), tag)); continue
-        if s == '---':
+        if s in ('---', '***', '* * *', '___'):
             flush(); out.append('<hr>'); i += 1; continue
         mi = IMG.fullmatch(s)
         if mi:
