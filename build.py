@@ -31,6 +31,8 @@ def read_pages():
         raw = open(f, encoding='utf-8').read()
         m = re.match(r'---\n(.*?)\n---\n(.*)', raw, re.S)
         meta = dict(line.split(': ', 1) for line in m.group(1).splitlines() if ': ' in line)
+        # Pages CMS puede poner comillas a los valores al guardar
+        meta = {k: (v[1:-1] if len(v) > 1 and v[0] == v[-1] and v[0] in '"\'' else v) for k, v in meta.items()}
         meta['orden'] = int(meta.get('orden', 0))
         meta['nivel'] = int(meta.get('nivel', 1))
         meta['body'] = m.group(2)
@@ -188,9 +190,10 @@ def page_html(p, pages):
  %s
  <div class="portada-texto">
   <h1>Academia<br>Piedralberche</h1>
-  <p>%s</p>
+  <p class="epigrafe">%s</p>
+  <p class="lema">%s</p>
  </div>
-</header>''' % (img_tag('', p['cabecera'], 'portada-img', eager=True), E(p.get('lema', '')))
+</header>''' % (img_tag('', p['cabecera'], 'portada-img', eager=True), E(p.get('epigrafe', '')), E(p.get('lema', '')))
     else:
         ban = '<figure class="banda">%s</figure>' % img_tag('', p['cabecera'], eager=True) if p.get('cabecera') else ''
         head = '<header class="cab">%s<h1>%s</h1></header>%s' % ('<p class="miga">%s</p>' % ' / '.join(crumbs) if crumbs else '', E(p['titulo']), ban)
