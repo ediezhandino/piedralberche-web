@@ -122,10 +122,54 @@ bloques:
       diversidad, la inclusión y el respeto mutuo en el juego.
 
 
-      Se enfatiza que los desafíos y la magia en el juego se llevarán a cabo de
-      manera que promueva la diversión y el entretenimiento sin cruzar líneas
-      inapropiadas o causar malestar a los participantes. El objetivo es
-      mantener un ambiente seguro y positivo para todos los jugadores, donde la
-      diversión y la camaradería sean fundamentales.
+      En el universo de Piedralberche ***no existen el abuso sexual ni la
+      violencia sexual, ni siquiera como conceptos abstractos. Ninguno de sus
+      habitantes, hechimante o mundano, concibe semejante posibilidad.***
+
+
+      Por tanto, no pueden aparecer en el trasfondo de ningún personaje, en
+      acontecimientos históricos, obras de ficción, relatos, amenazas ni
+      conversaciones dentro del juego. Tampoco se permiten las referencias
+      indirectas, las insinuaciones o las alusiones a su existencia, ni su
+      representación bajo ninguna circunstancia.
+
+
+      Esta es una característica de la realidad en la que se desarrolla nuestra
+      historia, igual que la existencia de la magia. Los personajes no pueden
+      investigarla ni cuestionarla, y no daremos una explicación dentro de la
+      ambientación.
+    tipo: lado
+  - imagen: /img/maestroarmero_A_magical_wedding_ceremony_with_two_male_wizard_f8aa6890-59c5-40a5-8c09-b20485350992_2.png
+    contenido: >-
+      ## El matrimonio, la familia y la descendencia
+
+
+      En la sociedad hechimante europea, el matrimonio es un vínculo jurídico
+      entre dos personas, independientemente de su sexo o género. Los
+      matrimonios múltiples carecen de reconocimiento legal. Existen también las
+      relaciones abiertas y el poliamor, que se aceptan mejor o peor según el
+      entorno.
+
+
+      Entre las familias de Vieja Sangre más tradicionalistas, el matrimonio
+      sigue siendo una herramienta política de primer orden. A la hora de elegir
+      pareja pueden pesar mucho las alianzas entre casas, el patrimonio, los
+      derechos sucesorios y la conservación de ciertas características mágicas
+      hereditarias.
+
+
+      En estos círculos, la legitimidad de la descendencia es un asunto
+      delicado. Una infidelidad puede provocar un escándalo considerable, y las
+      consecuencias de un nacimiento extramatrimonial pueden arrastrarse durante
+      generaciones. Por eso muchas de estas familias defienden la exclusividad
+      afectiva y sexual dentro del matrimonio, y desaprueban abiertamente
+      cualquier modelo de relación que, a su juicio, ponga en peligro el linaje
+      o siembre dudas sobre la filiación.
+
+
+      Tened presente que los valores de una familia hechimante muy conservadora
+      pueden diferir bastante de los de su equivalente mundano. A una familia de
+      rancio abolengo puede parecerle estupendo que su primogénito se case con
+      otro hombre y un auténtico escándalo que lo haga con un hijo de mundanos.
     tipo: lado
 ---
