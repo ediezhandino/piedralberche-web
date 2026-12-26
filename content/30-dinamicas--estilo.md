@@ -68,7 +68,7 @@ bloques:
     tipo: lado
   - imagen: /img/153.webp
     contenido: >-
-      ## Género y sexualidad en el mundo mágico
+      ## Género y sexualidad en la sociedad hechimante
 
 
       La igualdad de género en el mundo real varía, y aunque ninguna región
