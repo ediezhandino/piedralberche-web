@@ -139,7 +139,7 @@ bloques:
       investigarla ni cuestionarla, y no daremos una explicación dentro de la
       ambientación.
     tipo: lado
-  - imagen: /img/maestroarmero_A_magical_wedding_ceremony_with_two_male_wizard_f8aa6890-59c5-40a5-8c09-b20485350992_2.png
+  - imagen: /img/maestroarmero_A_magical_wedding_ceremony_with_two_male_wizard_fb54f459-1034-47fc-b992-4fdb66a69b0e_2.png
     contenido: >-
       ## El matrimonio, la familia y la descendencia
 
